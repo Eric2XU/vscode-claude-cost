@@ -22,9 +22,22 @@ Claude Cost makes no model calls, no network requests and spends no extra tokens
 
 ## Install
 
-### From GitHub
+### In VS Code
 
-In a terminal Claude Code session:
+Run these commands in the VS Code integrated terminal (or another command-line
+terminal where the `claude` command is available):
+
+```sh
+claude plugin marketplace add Eric2XU/vscode-claude-cost
+claude plugin install cost-meter@claude-cost
+```
+
+Choose user scope. Then start a new session; the footer appears after the next reply.
+
+### In the native Claude Code terminal
+
+The following slash commands work in Claude Code's native terminal, not in the
+VS Code panel:
 
 ```
 /plugin marketplace add Eric2XU/vscode-claude-cost
@@ -48,6 +61,8 @@ Add the plugin folder to the `env` block of `~/.claude/settings.json`. Merge the
 This works in the user settings file only, not in a project's settings. To try it once without installing, run `claude --plugin-dir ./plugin` from the repo root.
 
 ### Update
+
+These slash commands work in Claude Code's native terminal:
 
 ```
 /plugin marketplace update claude-cost
@@ -123,6 +138,8 @@ Everything comes from Claude Code's local accounting. There are no extra model c
 The log holds token counts, costs, durations, ids, the model name, tool names (never arguments), and a few enum-like engine fields (compaction trigger, cache miss causes). It never holds prompts, replies, tool arguments or secrets.
 
 ## Uninstall
+
+This slash command works in Claude Code's native terminal:
 
 ```
 /plugin uninstall cost-meter
