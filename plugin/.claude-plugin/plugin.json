@@ -1,0 +1,47 @@
+{
+  "name": "cost-meter",
+  "version": "1.0.0",
+  "author": {
+    "name": "Eric Weintraub"
+  },
+  "license": "MIT",
+  "description": "Claude Cost: token and cost meter for Claude Code. A one-line footer under each reply plus a per-session event log for later review",
+  "types": "./types/index.d.ts",
+  "userConfig": {
+    "display": {
+      "title": "Footer display",
+      "type": "string",
+      "options": [
+        "auto",
+        "text",
+        "file-only"
+      ],
+      "default": "auto",
+      "description": "Where to show the cost line. auto and text show it under each reply; file-only hides it and only writes the event log"
+    },
+    "retention": {
+      "title": "Keep logs for (days)",
+      "type": "string",
+      "options": [
+        "7",
+        "14",
+        "30",
+        "60",
+        "90",
+        "keep"
+      ],
+      "default": "30",
+      "description": "Once a day, at session start, delete event logs older than this. keep turns cleanup off. Needs Claude Code 2.1.339 or newer; older versions skip it"
+    },
+    "style": {
+      "title": "Footer style",
+      "type": "string",
+      "options": [
+        "emoji",
+        "plain"
+      ],
+      "default": "emoji",
+      "description": "emoji marks each name/value pair (💰 Session, 🆕 New, 📖 Cache read, 🎯 Hit, 🧠 Ctx, 🕒 time); plain keeps the original wording"
+    }
+  }
+}

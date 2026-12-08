@@ -1,0 +1,14 @@
+{
+  "name": "claude-cost",
+  "description": "Token and cost meter for Claude Code: a one-line footer under each reply and a per-session event log",
+  "owner": {
+    "name": "Eric Weintraub"
+  },
+  "plugins": [
+    {
+      "name": "cost-meter",
+      "source": "./plugin",
+      "description": "Footer with session and turn cost, per-category tokens, cache hit rate and context use, plus an event log for later review"
+    }
+  ]
+}
