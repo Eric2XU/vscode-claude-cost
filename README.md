@@ -31,6 +31,10 @@ terminal where the `claude` command is available):
 claude plugin marketplace add Eric2XU/vscode-claude-cost
 claude plugin install cost-meter@claude-cost
 ```
+Note if Claude isn't installed you can install using this command on modern Windows: 
+```
+winget install --id Anthropic.ClaudeCode --exact --source winget --accept-package-agreements --accept-source-agreements
+```
 
 Choose user scope. Then start a new session; the footer appears after the next reply.
 
